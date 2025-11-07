@@ -1,0 +1,2 @@
+This is a sample corpus. The tool returns files and line numbers matching query terms.
+Another line with sample words.
